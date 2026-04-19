@@ -1,0 +1,1 @@
+insert into users_registration values(2, "musthak","tester");
